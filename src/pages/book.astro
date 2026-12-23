@@ -1,0 +1,99 @@
+---
+// Migrated from book.html. Texts, links and images live in content/data/book.json.
+import data from '../../content/data/book.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/book.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {},
+    bodyAttrs: {"data-page":"book"},
+    styles: ["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap","/assets/css/style.css","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline>
+(function () {
+  var dark = false;
+  try {
+    var saved = JSON.parse(localStorage.getItem('th.theme.v1') || 'null');
+    if (saved) dark = saved === 'dark';
+    else if (window.matchMedia('(prefers-color-scheme: dark)').matches) dark = true;
+    else if (window.matchMedia('(prefers-color-scheme: light)').matches) dark = false;
+  } catch (e) {}
+  document.documentElement.classList.toggle('dark', dark);
+  document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+})();
+</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline>
+tailwind.config = {
+  darkMode: 'class',
+  corePlugins: { preflight: false },
+  theme: { container: { center: true, padding: { DEFAULT: '1rem', sm: '1.5rem', lg: '2rem' } }, extend: {
+    colors: { bg: 'var(--bg)', surface: 'var(--surface)', surface2: 'var(--surface-2)', ink: 'var(--text)', muted: 'var(--muted)', line: 'var(--border)', primary: 'var(--primary)', accent: 'var(--accent)' },
+    fontFamily: { display: ['Fraunces', 'Georgia', 'serif'], body: ['Inter', 'sans-serif'], mono: ['IBM Plex Mono', 'monospace'] },
+    borderRadius: { theme: 'var(--radius)' },
+    boxShadow: { theme: 'var(--shadow)' }
+  } }
+};
+</script>
+  </Fragment>
+
+<a {...cms.field('link1', 'link', { class: "skip" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+<div class="sos" role="region" aria-label="Emergency notice"><div class="container sos-in"><p><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span> <a data-sos="" {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a>. <a {...cms.field('link3', 'link')}><span data-cms-text>{cms.text('link3.text')}</span></a></p></div></div>
+<header class="site-head"><div class="container head-row">
+<a class="logo" href="/"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#47715F"></rect><path d="M12 31V18a8 8 0 0 1 16 0v13z" fill="#F7F4EF"></path><path d="M12 31V18a8 8 0 0 1 8-8v21z" fill="#DCE6DD"></path><circle cx="24" cy="22" r="1.800" fill="#5A3B52"></circle></svg><span data-cfg="brand" {...cms.field('text2', 'text')}>{cms.text('text2')}</span></a>
+<nav class="nav" aria-label="Main"><a {...cms.field('link4', 'link')}><span data-cms-text>{cms.text('link4.text')}</span></a><a {...cms.field('link5', 'link')}><span data-cms-text>{cms.text('link5.text')}</span></a><a data-nav="match" {...cms.field('link6', 'link')}><span data-cms-text>{cms.text('link6.text')}</span></a><a {...cms.field('link7', 'link')}><span data-cms-text>{cms.text('link7.text')}</span></a><a {...cms.field('link8', 'link')}><span data-cms-text>{cms.text('link8.text')}</span></a><a data-nav="crisis" {...cms.field('link9', 'link')}><span data-cms-text>{cms.text('link9.text')}</span></a></nav>
+<div class="head-tools"><button type="button" class="icon-btn" data-theme-toggle="" aria-label="Switch theme"><i data-lucide="sun" class="sun"></i><i data-lucide="moon" class="moon"></i></button><button type="button" class="icon-btn saved-btn" data-open="shortlist" aria-expanded="false" aria-controls="shortlist" aria-label="Your shortlist"><i data-lucide="bookmark" aria-hidden="true"></i><span data-saved-count="" hidden="" {...cms.field('text3', 'text', { class: "badge-count" })}>{cms.text('text3')}</span></button><a aria-label="Crisis help, call 999" {...cms.field('link10', 'link', { class: "pill-sos" })}><span data-cms-text>{cms.text('link10.text')}</span></a><a {...cms.field('link11', 'link', { class: "btn btn-primary btn-sm" })}><span data-cms-text>{cms.text('link11.text')}</span></a><button type="button" class="icon-btn menu-btn" data-open="menu" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i data-lucide="menu"></i></button></div>
+</div></header>
+<main id="main" tabindex="-1" style="outline:none">
+<div class="container page-head"><h1 {...cms.field('text4', 'text')}>{cms.text('text4')}</h1><p {...cms.field('text5', 'text', { class: "lead" })}>{cms.text('text5')}</p></div>
+<div class="container" id="book-view"><form class="book has-side" id="book-form" novalidate=""><div><ol class="prog" id="book-top"><li {...cms.field('text6', 'text')}>{cms.text('text6')}</li><li {...cms.field('text7', 'text')}>{cms.text('text7')}</li><li {...cms.field('text8', 'text')}>{cms.text('text8')}</li><li {...cms.field('text9', 'text')}>{cms.text('text9')}</li></ol>
+<div class="bstep"><h2 tabindex="-1" {...cms.field('text10', 'text')}>{cms.text('text10')}</h2><div class="picks" id="types" role="radiogroup" aria-label="Session type"></div><h3 {...cms.field('text11', 'text')}>{cms.text('text11')}</h3><div class="picks duo" role="radiogroup" aria-label="Format"><label class="pick"><input type="radio" name="format" value="online" /><span><strong {...cms.field('text12', 'text')}>{cms.text('text12')}</strong><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></span></label><label class="pick"><input type="radio" name="format" value="inperson" /><span><strong {...cms.field('text14', 'text')}>{cms.text('text14')}</strong><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></span></label></div><div class="field"><label for="therapist" {...cms.field('text16', 'text')}>{cms.text('text16')}</label><select class="input" id="therapist" name="therapist"></select><small id="th-note" role="status"></small></div></div>
+<div class="bstep" hidden=""><h2 tabindex="-1" {...cms.field('text17', 'text')}>{cms.text('text17')}</h2><p {...cms.field('text18', 'text', { class: "demo-note" })}>{cms.text('text18')}</p><div class="days" id="slot-list" tabindex="-1"></div><p {...cms.field('text19', 'text', { class: "hint" })}>{cms.text('text19')}</p></div>
+<div class="bstep" hidden=""><h2 tabindex="-1" {...cms.field('text20', 'text')}>{cms.text('text20')}</h2><div class="grid-2">
+<div class="field"><label for="name" {...cms.field('text21', 'text')}>{cms.text('text21')}</label><input class="input" id="name" name="name" autocomplete="given-name" maxlength="60" /><small {...cms.field('text22', 'text')}>{cms.text('text22')}</small></div><div class="field"><label for="phone" {...cms.field('text23', 'text')}>{cms.text('text23')}</label><input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" maxlength="18" /></div>
+<div class="field"><label for="district" {...cms.field('text24', 'text')}>{cms.text('text24')}</label><select class="input" id="district" name="district"><option value="" {...cms.field('text25', 'text')}>{cms.text('text25')}</option></select></div><div class="field"><label for="area" {...cms.field('text26', 'text')}>{cms.text('text26')}</label><input class="input" id="area" name="area" autocomplete="address-level3" maxlength="60" placeholder="For example Mirpur" /></div>
+<div class="field"><label for="email" {...cms.field('text27', 'text')}>{cms.text('text27')}</label><input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="90" /></div><div class="field"><label for="language" {...cms.field('text28', 'text')}>{cms.text('text28')}</label><select class="input" id="language" name="language"><option {...cms.field('text29', 'text')}>{cms.text('text29')}</option><option {...cms.field('text30', 'text')}>{cms.text('text30')}</option><option {...cms.field('text31', 'text')}>{cms.text('text31')}</option></select></div>
+<div class="field full"><label for="note" {...cms.field('text32', 'text')}>{cms.text('text32')}</label><textarea class="input" id="note" name="note" maxlength="280" aria-describedby="note-h"></textarea><small id="note-h" {...cms.field('text33', 'text')}>{cms.text('text33')}</small></div></div>
+<label class="check"><input type="checkbox" name="adult" id="adult" /><span {...cms.field('text34', 'text')}>{cms.text('text34')}</span></label><label class="check"><input type="checkbox" name="consent" id="consent" /><span {...cms.field('text35', 'text')}>{cms.text('text35')}</span></label><label class="check"><input type="checkbox" name="keep" /><span {...cms.field('text36', 'text')}>{cms.text('text36')}</span></label></div>
+<div class="bstep" hidden=""><h2 tabindex="-1" {...cms.field('text37', 'text')}>{cms.text('text37')}</h2><dl class="slip" id="review"></dl><div id="note-field" hidden=""><label class="check"><input type="checkbox" name="addnote" id="addnote" /><span {...cms.field('text38', 'text')}>{cms.text('text38')}</span></label></div>
+<label class="check"><input type="checkbox" name="ack" id="ack" /><span {...cms.field('text39', 'text')}>{cms.text('text39')}</span></label><p class="hint"><span {...cms.field('text40', 'text')}>{cms.text('text40')}</span> <a {...cms.field('link12', 'link', { class: "ul" })}><span data-cms-text>{cms.text('link12.text')}</span></a> <span {...cms.field('text41', 'text')}>{cms.text('text41')}</span> <a {...cms.field('link13', 'link', { class: "ul" })}><span data-cms-text>{cms.text('link13.text')}</span></a>.</p></div>
+<div class="errors" id="errors" hidden=""></div><div class="btn-row nextrow"><button type="button" id="prev" {...cms.field('text42', 'text', { class: "btn btn-ghost" })}>{cms.text('text42')}</button><button type="submit" class="btn btn-primary"><span data-next-label="" {...cms.field('text43', 'text')}>{cms.text('text43')}</span></button></div>
+<div class="sos-mini"><p><span {...cms.field('text44', 'text')}>{cms.text('text44')}</span> <a data-sos="" {...cms.field('link14', 'link')}><span data-cms-text>{cms.text('link14.text')}</span></a>. <a {...cms.field('link15', 'link')}><span data-cms-text>{cms.text('link15.text')}</span></a></p></div></div>
+<aside class="side" aria-label="Your request"><h2 {...cms.field('text45', 'text')}>{cms.text('text45')}</h2><dl id="sum"></dl><p {...cms.field('text46', 'text', { class: "hint" })}>{cms.text('text46')}</p></aside>
+<div class="action-bar"><strong class="mono" data-fee=""></strong><button type="submit" class="btn btn-primary btn-sm"><span data-next-label="" {...cms.field('text47', 'text')}>{cms.text('text47')}</span></button></div></form></div>
+</main>
+<footer class="site-foot"><div class="container"><div class="foot-sos"><p><strong {...cms.field('text48', 'text')}>{cms.text('text48')}</strong> <span {...cms.field('text49', 'text')}>{cms.text('text49')}</span> <a data-sos="" {...cms.field('link16', 'link')}><span data-cms-text>{cms.text('link16.text')}</span></a>. <a {...cms.field('link17', 'link')}><span data-cms-text>{cms.text('link17.text')}</span></a></p><button type="button" data-clear-all="" {...cms.field('text50', 'text', { class: "btn btn-ghost" })}>{cms.text('text50')}</button></div>
+<div class="foot-grid"><div class="foot-brand"><p class="foot-name" data-cfg="brand"></p><p {...cms.field('text51', 'text')}>{cms.text('text51')}</p><div class="social"><a href="#" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i></a><a href="#" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a><a href="#" aria-label="YouTube"><i data-lucide="youtube" aria-hidden="true"></i></a><a href="https://wa.me/" data-wa="" aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i></a></div></div>
+<nav aria-label="Support"><h2 {...cms.field('text52', 'text')}>{cms.text('text52')}</h2><ul><li><a {...cms.field('link18', 'link')}><span data-cms-text>{cms.text('link18.text')}</span></a></li><li><a {...cms.field('link19', 'link')}><span data-cms-text>{cms.text('link19.text')}</span></a></li><li><a {...cms.field('link20', 'link')}><span data-cms-text>{cms.text('link20.text')}</span></a></li><li><a {...cms.field('link21', 'link')}><span data-cms-text>{cms.text('link21.text')}</span></a></li><li><a {...cms.field('link22', 'link')}><span data-cms-text>{cms.text('link22.text')}</span></a></li><li><a {...cms.field('link23', 'link')}><span data-cms-text>{cms.text('link23.text')}</span></a></li></ul></nav>
+<nav aria-label="Therapists"><h2 {...cms.field('text53', 'text')}>{cms.text('text53')}</h2><ul><li><a {...cms.field('link24', 'link')}><span data-cms-text>{cms.text('link24.text')}</span></a></li><li><a {...cms.field('link25', 'link')}><span data-cms-text>{cms.text('link25.text')}</span></a></li><li><a {...cms.field('link26', 'link')}><span data-cms-text>{cms.text('link26.text')}</span></a></li><li><a {...cms.field('link27', 'link')}><span data-cms-text>{cms.text('link27.text')}</span></a></li><li><a {...cms.field('link28', 'link')}><span data-cms-text>{cms.text('link28.text')}</span></a></li><li><a {...cms.field('link29', 'link')}><span data-cms-text>{cms.text('link29.text')}</span></a></li></ul></nav>
+<nav aria-label="Practice"><h2 {...cms.field('text54', 'text')}>{cms.text('text54')}</h2><ul><li><a {...cms.field('link30', 'link')}><span data-cms-text>{cms.text('link30.text')}</span></a></li><li><a {...cms.field('link31', 'link')}><span data-cms-text>{cms.text('link31.text')}</span></a></li><li><a {...cms.field('link32', 'link')}><span data-cms-text>{cms.text('link32.text')}</span></a></li><li><a {...cms.field('link33', 'link')}><span data-cms-text>{cms.text('link33.text')}</span></a></li><li><a {...cms.field('link34', 'link')}><span data-cms-text>{cms.text('link34.text')}</span></a></li><li><a {...cms.field('link35', 'link')}><span data-cms-text>{cms.text('link35.text')}</span></a></li></ul></nav>
+<div><h2 {...cms.field('text55', 'text')}>{cms.text('text55')}</h2><ul class="foot-contact"><li><i data-lucide="message-circle" aria-hidden="true"></i><a data-wa="" {...cms.field('link36', 'link')}><span data-cms-text>{cms.text('link36.text')}</span></a></li><li><i data-lucide="phone" aria-hidden="true"></i><a href="tel:" data-tel=""><span data-cfg="phone"></span></a></li><li><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:" data-mail=""><span data-cfg="email"></span></a></li><li><i data-lucide="map-pin" aria-hidden="true"></i><span data-cfg="address"></span></li><li><i data-lucide="clock" aria-hidden="true"></i><span data-cfg="hours"></span></li></ul></div></div>
+<div class="foot-end"><p>© <span data-cfg="year"></span> <span data-cfg="brand"></span></p><p class="foot-chips"><span {...cms.field('text56', 'text')}>{cms.text('text56')}</span></p></div></div></footer>
+<div id="scrim"></div>
+<div class="sheet menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" hidden="">
+<div class="sheet-head"><span class="logo"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#47715F"></rect><path d="M12 31V18a8 8 0 0 1 16 0v13z" fill="#F7F4EF"></path><path d="M12 31V18a8 8 0 0 1 8-8v21z" fill="#DCE6DD"></path><circle cx="24" cy="22" r="1.800" fill="#5A3B52"></circle></svg><span data-cfg="brand" {...cms.field('text57', 'text')}>{cms.text('text57')}</span></span><button type="button" class="icon-btn" data-close="" aria-label="Close menu"><i data-lucide="x"></i></button></div>
+<nav class="menu-links" aria-label="Mobile"><a style="--i:0" data-close="" {...cms.field('link37', 'link')}><span data-cms-text>{cms.text('link37.text')}</span></a><a style="--i:1" data-close="" {...cms.field('link38', 'link')}><span data-cms-text>{cms.text('link38.text')}</span></a><a data-nav="match" style="--i:2" data-close="" {...cms.field('link39', 'link')}><span data-cms-text>{cms.text('link39.text')}</span></a><a style="--i:3" data-close="" {...cms.field('link40', 'link')}><span data-cms-text>{cms.text('link40.text')}</span></a><a style="--i:4" data-close="" {...cms.field('link41', 'link')}><span data-cms-text>{cms.text('link41.text')}</span></a><a data-nav="crisis" style="--i:5" data-close="" {...cms.field('link42', 'link')}><span data-cms-text>{cms.text('link42.text')}</span></a></nav>
+<div class="sheet-body btn-row"><a {...cms.field('link43', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link43.text')}</span></a><a data-wa="" {...cms.field('link44', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link44.text')}</span></a></div>
+</div>
+<div class="sheet" id="shortlist" role="dialog" aria-modal="true" aria-label="Your shortlist" aria-hidden="true" hidden=""><div class="sheet-head"><h2 {...cms.field('text58', 'text')}>{cms.text('text58')}</h2><button type="button" class="icon-btn" data-close="" aria-label="Close shortlist"><i data-lucide="x" aria-hidden="true"></i></button></div><div class="sheet-body" id="saved-list"></div></div>
+<button type="button" class="to-top" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+<a class="wa-bubble" data-wa="Assalamu alaikum, I would like to know about booking a session" href="https://wa.me/" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.08-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h0a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.47-8.42"></path></svg><span {...cms.field('text59', 'text', { class: "wa-tip" })}>{cms.text('text59')}</span></a>
+<script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/ui.js"></script>
+<script is:inline src="/assets/js/match.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/book.js"></script>
+
+
+
+</BaseLayout>

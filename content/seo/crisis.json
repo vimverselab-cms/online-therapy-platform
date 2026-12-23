@@ -1,0 +1,31 @@
+{
+  "title": "Crisis help in Bangladesh: call 999 — Nirob Ghor",
+  "description": "What to do if someone is in immediate danger in Bangladesh, what to say when you call 999, phone lines and short grounding exercises.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/18246654/pexels-photo-18246654.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Crisis help in Bangladesh: call 999 — Nirob Ghor",
+    "description": "What to do if someone is in immediate danger in Bangladesh, what to say when you call 999, phone lines and short grounding exercises.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Crisis help in Bangladesh: call 999 — Nirob Ghor",
+    "description": "What to do if someone is in immediate danger in Bangladesh, what to say when you call 999, phone lines and short grounding exercises."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F4EF\">"
+  ]
+}

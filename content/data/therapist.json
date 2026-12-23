@@ -1,0 +1,297 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "This site is not an emergency service. If you or someone else is in immediate danger, call",
+  "link2": {
+    "text": "999",
+    "href": "tel:999",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Nirob Ghor",
+  "link4": {
+    "text": "Therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Matching",
+    "href": "/match",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link10": {
+    "text": "999",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Not an emergency service.",
+  "text5": "In immediate danger, call",
+  "link12": {
+    "text": "999",
+    "href": "tel:999",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "What to do in an emergency",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Clear my data on this device",
+  "text7": "Careful, confidential counselling in Bangla and English, online and in Dhanmondi.",
+  "text8": "Support",
+  "link14": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "What to do in an emergency",
+    "href": "/crisis#now",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Phone lines",
+    "href": "/crisis#lines-section",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Steady yourself",
+    "href": "/crisis#grounding",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text9": "Therapists",
+  "link20": {
+    "text": "Speaking Bangla",
+    "href": "/?language=Bangla#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Speaking English",
+    "href": "/?language=English#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Online",
+    "href": "/?format=online#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "In person",
+    "href": "/?format=inperson#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "For relationships",
+    "href": "/?focus=relationships#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "All therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Practice",
+  "link26": {
+    "text": "What a session is like",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Confidentiality",
+    "href": "/policy#confidentiality",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Cancellation",
+    "href": "/policy#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Get directions",
+    "href": "https://www.google.com/maps/search/?api=1&query=Road+9A+Dhanmondi+Dhaka",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Contact",
+  "link32": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text12": "Demo theme, not a clinical service",
+  "text13": "Nirob Ghor",
+  "link33": {
+    "text": "Therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Matching",
+    "href": "/match",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "Your shortlist",
+  "text15": "Questions about fees or fit? Message us"
+}

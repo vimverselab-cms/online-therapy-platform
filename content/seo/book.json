@@ -1,0 +1,31 @@
+{
+  "title": "Ask for a session — Nirob Ghor",
+  "description": "Choose a session type, a therapist and a time, then send your request to the practice on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/18246654/pexels-photo-18246654.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Ask for a session — Nirob Ghor",
+    "description": "Choose a session type, a therapist and a time, then send your request to the practice on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Ask for a session — Nirob Ghor",
+    "description": "Choose a session type, a therapist and a time, then send your request to the practice on WhatsApp."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F4EF\">"
+  ]
+}

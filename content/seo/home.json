@@ -1,0 +1,64 @@
+{
+  "title": "Nirob Ghor — online and in-person counselling in Bangladesh",
+  "description": "Online and in-person counselling in Bangla and English. See who fits your preferences and why, then request a session on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/18246654/pexels-photo-18246654.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Nirob Ghor — online and in-person counselling in Bangladesh",
+    "description": "Online and in-person counselling in Bangla and English. See who fits your preferences and why, then request a session on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Nirob Ghor",
+        "description": "Online and in-person counselling in Bangla and English. See who fits your preferences and why, then request a session on WhatsApp.",
+        "telephone": "+8801817807594",
+        "priceRange": "৳1,800–৳3,800",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 31, Road 9A, Dhanmondi",
+          "addressLocality": "Dhaka",
+          "postalCode": "1209",
+          "addressCountry": "BD"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Individual counselling session",
+        "serviceType": "Counselling",
+        "areaServed": "BD",
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Nirob Ghor"
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "Couples session",
+        "serviceType": "Counselling",
+        "areaServed": "BD",
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Nirob Ghor"
+        }
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F4EF\">"
+  ]
+}

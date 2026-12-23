@@ -1,0 +1,364 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "This site is not an emergency service. If you or someone else is in immediate danger, call",
+  "link2": {
+    "text": "999",
+    "href": "tel:999",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Nirob Ghor",
+  "link4": {
+    "text": "Therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Matching",
+    "href": "/match",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link10": {
+    "text": "999",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Policies",
+  "text5": "How we treat what you tell us, what it costs, and where our limits are.",
+  "text6": "Privacy",
+  "text7": "Terms of service",
+  "text8": "Confidentiality and records",
+  "text9": "Fees and cancellation",
+  "text10": "Safety and emergencies",
+  "text11": "Data on this device",
+  "text12": "Privacy",
+  "text13": "This website has no account and no server of its own that stores your answers. The booking form puts your details into a WhatsApp message, and you choose whether to send it.",
+  "text14": "What we receive",
+  "text15": "If you press send, the practice receives your name, number, area, language and the session you asked for. Your matching answers are never added to the message. Your note is added only if you tick the box.",
+  "text16": "Other services",
+  "text17": "WhatsApp has its own privacy policy. Photos, fonts and icons on this site load from outside providers, which can see that a browser asked for them.",
+  "text18": "Terms of service",
+  "text19": "A request becomes a booking only when the practice confirms it on WhatsApp. Slots shown on the site are a demo snapshot.",
+  "text20": "What counselling can and cannot do",
+  "text21": "We do not promise any result. A session is not a diagnosis, a prescription or a replacement for medical care.",
+  "text22": "About this theme",
+  "text23": "This is a demo theme and not a clinical service. The therapists, prices and quotes are samples. This page is sample text and is not legal or clinical advice.",
+  "text24": "Confidentiality and records",
+  "text25": "What you say in a session stays between you and your therapist, with these limits:",
+  "text26": "There is a serious and immediate risk to your life or someone else’s.",
+  "text27": "A child is being harmed or is at risk of harm.",
+  "text28": "A court or the law requires it.",
+  "text29": "Where possible, your therapist talks to you first.",
+  "text30": "Supervision",
+  "text31": "Therapists discuss their work with a senior colleague without using your name.",
+  "text32": "Teenagers",
+  "text33": "A parent or guardian agrees before we see someone aged 13 to 17. The therapist explains to both of them what stays private.",
+  "text34": "Fees and cancellation",
+  "text35": "You pay the practice directly after it confirms your slot. The website never asks for payment.",
+  "text36": "With 24 hours’ notice or more, you can move or cancel free of charge.",
+  "text37": "With less notice, the session fee may still apply. Tell us if it was an emergency.",
+  "text38": "If the therapist cancels, you choose a new time or a full refund.",
+  "text39": "If the connection fails, we call you by phone or arrange another time.",
+  "text40": "Safety and emergencies",
+  "text41": "This is not an emergency service. If you or someone else is in immediate danger, call",
+  "link12": {
+    "text": "999",
+    "href": "tel:999",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "or go to the nearest hospital emergency department.",
+  "text43": "We read WhatsApp messages during opening hours only. Do not use WhatsApp, the booking form or email to tell us about an emergency.",
+  "text44": "Helpline numbers",
+  "text45": "The numbers on the",
+  "link13": {
+    "text": "crisis help page",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "show where and when they were checked. The site owner must verify each number before publishing and check them again regularly.",
+  "text47": "Data on this device",
+  "text48": "These things are kept in this browser and nowhere else:",
+  "text49": "Your matching answers, as short codes such as “evening”",
+  "text50": "Your shortlist and the last few profiles you opened",
+  "text51": "A booking you started, with contact details but without your note, until you send it",
+  "text52": "Your contact details, if you asked us to remember them",
+  "text53": "The reference and slot of your last 20 requests",
+  "text54": "Your light or dark theme choice",
+  "text55": "Anyone who uses this browser could see them. Clear them if you share this device.",
+  "text56": "Clear my data on this device",
+  "text57": "Not an emergency service.",
+  "text58": "In immediate danger, call",
+  "link14": {
+    "text": "999",
+    "href": "tel:999",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "What to do in an emergency",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Clear my data on this device",
+  "text60": "Careful, confidential counselling in Bangla and English, online and in Dhanmondi.",
+  "text61": "Support",
+  "link16": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "What to do in an emergency",
+    "href": "/crisis#now",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Phone lines",
+    "href": "/crisis#lines-section",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Steady yourself",
+    "href": "/crisis#grounding",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text62": "Therapists",
+  "link22": {
+    "text": "Speaking Bangla",
+    "href": "/?language=Bangla#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Speaking English",
+    "href": "/?language=English#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Online",
+    "href": "/?format=online#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "In person",
+    "href": "/?format=inperson#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "For relationships",
+    "href": "/?focus=relationships#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "All therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text63": "Practice",
+  "link28": {
+    "text": "What a session is like",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Confidentiality",
+    "href": "/policy#confidentiality",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Cancellation",
+    "href": "/policy#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Get directions",
+    "href": "https://www.google.com/maps/search/?api=1&query=Road+9A+Dhanmondi+Dhaka",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text64": "Contact",
+  "link34": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text65": "Demo theme, not a clinical service",
+  "text66": "Nirob Ghor",
+  "link35": {
+    "text": "Therapists",
+    "href": "/#therapists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Matching",
+    "href": "/match",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Fees",
+    "href": "/#fees",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Crisis help",
+    "href": "/crisis",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text67": "Your shortlist",
+  "text68": "Questions about fees or fit? Message us"
+}
